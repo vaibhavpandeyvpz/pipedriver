@@ -1,0 +1,42 @@
+{
+  "name": "pipedriver",
+  "version": "1.0.0",
+  "description": "MCP server for Pipedrive v2 API — tools for deals, persons, organizations, products, activities, and more.",
+  "license": "MIT",
+  "author": "Vaibhav Pandey <contact@vaibhavpandey.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vaibhavpandeyvpz/pipedriver.git"
+  },
+  "bugs": {
+    "url": "https://github.com/vaibhavpandeyvpz/pipedriver/issues"
+  },
+  "homepage": "https://github.com/vaibhavpandeyvpz/pipedriver#readme",
+  "type": "module",
+  "main": "dist/lib.js",
+  "types": "dist/lib.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/lib.d.ts",
+      "import": "./dist/lib.js"
+    }
+  },
+  "bin": {
+    "pipedriver": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "jest"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "pipedrive": "^31.2.1",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.2.0",
+    "typescript": "^5.9.3"
+  }
+}

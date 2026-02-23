@@ -1,0 +1,10 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "rootDir": ".",
+    "module": "commonjs",
+    "moduleResolution": "Node16",
+    "noEmit": true
+  },
+  "include": ["tests/**/*", "src/**/*"]
+}
